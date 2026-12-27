@@ -158,7 +158,7 @@ dialog .cab{display:flex;justify-content:space-between;align-items:center;margin
 @media (max-width:900px){
 .btn.menu{display:inline-flex}.prog{display:none}.logo{margin-right:auto}.top>div{height:62px;gap:8px}
 .wrap{grid-template-columns:minmax(0,1fr);padding-top:18px}
-.side{position:fixed;z-index:60;top:calc(10px + env(safe-area-inset-top));bottom:calc(10px + env(safe-area-inset-bottom));left:calc(10px + env(safe-area-inset-left));width:min(292px,82vw);max-height:none;transform:translateX(-115%);visibility:hidden;transition:transform .3s ease,visibility .3s}
+.side{position:fixed;z-index:60;top:calc(10px + env(safe-area-inset-top));bottom:calc(10px + env(safe-area-inset-bottom));left:calc(10px + env(safe-area-inset-left));width:min(292px,82vw);max-height:none;align-self:stretch;touch-action:pan-y;-webkit-overflow-scrolling:touch;transform:translateX(-115%);visibility:hidden;transition:transform .3s ease,visibility .3s}
 .ab .side{transform:none;visibility:visible}.ab{overflow:hidden}
 .veu{display:block;position:fixed;inset:0;z-index:50;background:rgba(45,25,60,.52);opacity:0;pointer-events:none;transition:opacity .3s}.ab .veu{opacity:1;pointer-events:auto}
 .side button{min-height:44px}.g2,.roda{grid-template-columns:minmax(0,1fr)}.roda>.card:first-child{position:static}}
